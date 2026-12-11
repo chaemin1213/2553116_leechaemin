@@ -1252,8 +1252,12 @@ MonoBehaviour:
     video: {fileID: 0}
   - image: {fileID: 21300000, guid: 29a56b1aa0beece41ae339d27ddb9d75, type: 3}
     video: {fileID: 0}
-  - image: {fileID: 0}
-    video: {fileID: 32900000, guid: ec7b58a1683cebb48aa4ab59525e25e6, type: 3}
+  - image: {fileID: 21300000, guid: 4d44fef15150f79459514fcd809db19f, type: 3}
+    video: {fileID: 0}
+  - image: {fileID: 21300000, guid: 856bb3b0e4940d4469ebde74594be7e3, type: 3}
+    video: {fileID: 0}
+  - image: {fileID: 21300000, guid: ba161ffcd62e4204ca675ad4a90eb378, type: 3}
+    video: {fileID: 0}
   prevButtonObject: {fileID: 757331505}
   nextSceneName: BackgroundTest
 --- !u!4 &1646451967
