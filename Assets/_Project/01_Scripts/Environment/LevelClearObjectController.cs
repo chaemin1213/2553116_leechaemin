@@ -31,6 +31,9 @@ namespace GameProject.Environment
         public void RegisterHit()
         {
             wasHit = true;
+            Animator anim = GetComponent<Animator>();
+            if (anim != null)
+                anim.speed = 0f;
         }
 
         private void Update()
