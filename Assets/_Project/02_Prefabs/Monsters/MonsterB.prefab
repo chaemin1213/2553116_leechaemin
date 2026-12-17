@@ -39,7 +39,7 @@ SpriteRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1678693656698986258}
-  m_Enabled: 0
+  m_Enabled: 1
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -329,8 +329,8 @@ MonoBehaviour:
     m_Bits: 1
   groundCheckFootOffsetY: 0.05
   groundCheckDistance: 0.25
-  hurtBoxSize: {x: 1.6, y: 1.4}
-  hurtBoxOffset: {x: 0, y: 1.35}
+  hurtBoxSize: {x: 2.46, y: 2.21}
+  hurtBoxOffset: {x: 0, y: 1.13}
   attack1BoxSize: {x: 3.54, y: 1.8}
   attack1BoxOffset: {x: -1.35, y: 0.8}
   attack2BoxSize: {x: 5.2, y: 2.4}
@@ -390,7 +390,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 5d39a9910805b2d4cacf9dbc85c0606b, type: 3}
   - {fileID: 21300000, guid: e34c8513d07e9c84ea16c324ea095e6c, type: 3}
   attack1EffectStartFrame: 6
-  attack1EffectOffset: {x: -1.85, y: 2.6, z: 0}
+  attack1EffectOffset: {x: -1.85, y: 0, z: 0}
   attack1EffectScale: {x: 0.9, y: 0.9, z: 1}
   attack1DamageFrame: 6
   attack2EffectRenderer: {fileID: 2680925471173150453}
@@ -408,14 +408,14 @@ MonoBehaviour:
     volume: 1
     pitchVariance: 0.05
   attack2Sfx:
-    clip: {fileID: 8300000, guid: 1380352a3e2d4ce4da50b9d9bafe2aab, type: 3}
+    clip: {fileID: 8300000, guid: b8102238e4b958a4aa5748272e9668bd, type: 3}
     volume: 1
     pitchVariance: 0.05
   hitSfx:
-    clip: {fileID: 8300000, guid: f63ebd2c65caaf249b1838a81406ec68, type: 3}
+    clip: {fileID: 8300000, guid: 66f1ad4bba97af34da221bbfabe90052, type: 3}
     volume: 1
     pitchVariance: 0.05
   deathSfx:
-    clip: {fileID: 8300000, guid: d89d168c979707443a9edd7109f977ee, type: 3}
+    clip: {fileID: 8300000, guid: 78645fd9466ada34cb8bee4d4659a9a4, type: 3}
     volume: 1
     pitchVariance: 0.05
