@@ -234,4 +234,4 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: 89eeeb53835339945a33385a699850e0, type: 3}
     volume: 1
     pitchVariance: 0.05
-  attackSwingFrame: 1
+  attackSwingFrame: 3
